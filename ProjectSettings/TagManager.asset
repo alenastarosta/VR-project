@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Tub1
+  - Tub2
+  - Tub3
+  - Tub4
+  - Tub5
+  - Tub6
+  - Tub7
+  - Tub8
+  - Tub9
+  - TubFalse
+  - TubFalse2
+  - TubFalse2Ex
+  - TubFalseEx
+  - Perekis
+  - Vatka
+  - Iod
+  - Bint
+  - BintNew
+  - Ice
+  - Podushka
+  - Tablets
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
